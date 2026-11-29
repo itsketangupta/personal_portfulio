@@ -9,13 +9,13 @@ I just thinking lets make a another portfolio website yah its second portfulio o
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/itsketangupta/Quizify.git
+git clone https://github.com/itsketangupta/personal_portfulio.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd Quizify
+cd personal_portfulio
 ```
 
 ### 3. Run the project
