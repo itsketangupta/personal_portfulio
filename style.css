@@ -10,6 +10,11 @@
     display: none;
 }
 
+body {
+    background-color: #ffffff;
+    background-image: radial-gradient(#cccccc 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+}
 
 nav {
     background-color: #fbfbfb;
@@ -223,6 +228,15 @@ nav .right {
 .github {
     padding: 1rem;
     width: 50%;
+}
+
+.skills .imgs img {
+    width: 55px;
+    height: 55px;
+}
+
+.skills .imgs {
+    display: flex;
 }
 
 .github .skills h3 {
