@@ -1,7 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
-    font-family: Departure Mono, ui-monospace, monospace;
+    font-family: "Doto", sans-serif;
     scrollbar-width: none;
     -ms-overflow-style: none;
 }
@@ -252,6 +254,38 @@ nav .right {
 
 footer {
     color: #8b949e;
-    /* position: absolute;
-    bottom: 0; */
+}
+
+.missions {
+    user-select: none;
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    padding: 2rem;
+}
+
+.mission {
+    padding: 1rem;
+    width: 200px;
+    cursor: pointer;
+    height: 325px;
+    border: 1px solid #a1a1a1;
+    border-style: dashed;
+}
+
+.mission .status {
+    color: #c0c0c0;
+}
+
+.mission h2 {
+    margin-top: 1rem;
+    color: #303030;
+    font-weight: 1000;
+    font-size: 0.95rem;
+}
+
+.mission p {
+    margin-top: 1rem;
+    color: #0b0b0b;
 }
