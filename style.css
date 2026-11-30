@@ -289,3 +289,40 @@ footer {
     margin-top: 1rem;
     color: #0b0b0b;
 }
+
+.pictures {
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.picture img {
+    width: 500px;
+    height: 280px;
+}
+
+.picture {
+    width: 500px;
+}
+
+.picture_college {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-height: 150px;
+}
+
+.picture_college img {
+    width: 250px;
+    height: 140px;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+.picture_txt {
+    width: 500px;
+    height: 280px;
+    color: #0b0b0b;
+    background-color: #fbd6681e;
+}
