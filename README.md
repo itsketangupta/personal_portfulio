@@ -28,6 +28,12 @@ Or, if you are using VS Code:
 
 ---
 
+## New freatures added in this project
+
+* Added a missions tab ofc for missions.
+* Added a pictures tab for the events pics. 
+
+
 ## What I learned
 
 First of all i learned the the smol mistake can cause big thing ;) i have suffer a lot i just write a single css property wrong and then thinking were i do mistake then i rewrite the css property into another div then i thought ohh yah ig i write this property into that div and yah that is ;) ig u can understand what i am trying to telling.
@@ -36,9 +42,9 @@ First of all i learned the the smol mistake can cause big thing ;) i have suffer
 
 ## Language used
 
-* HTML 61.8%
-* CSS 26.2%
-* JavaScript 12%
+* HTML 70%
+* CSS 22.5%
+* JavaScript 7.5%
 
 ---
 
