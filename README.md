@@ -50,7 +50,8 @@ First of all i learned the the smol mistake can cause big thing ;) i have suffer
 
 ## Demo link 
 
-![alt text](assests/{C921A62F-A198-41E3-830A-75A74B69880B}.png)
+<img width="1920" height="1002" alt="{D3B11F58-4AC1-40AD-AA70-FB10F08E7ACA}" src="https://github.com/user-attachments/assets/bcd19212-b859-4c5c-a6c5-f66422191cc8" />
+
 
 [portfolio](https://itsnotketan.vercel.app/)
 
