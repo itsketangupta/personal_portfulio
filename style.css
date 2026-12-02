@@ -326,3 +326,19 @@ footer {
     color: #0b0b0b;
     background-color: #fbd6681e;
 }
+
+@media (max-width: 524px) {
+    .picture {
+        width: 100%;
+    }
+
+    .picture img {
+        width: 100%;
+        height: auto;
+    }
+
+    .picture_college img {
+        width: 100%;
+        height: auto;
+    }
+}
